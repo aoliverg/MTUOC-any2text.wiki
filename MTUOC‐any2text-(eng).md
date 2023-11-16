@@ -46,4 +46,50 @@ The converted text file will be named file.docx.txt
 
 When converting PDF files, you can use the -f option to try to fix the incorrect line breaks in the document. It uses a simple heuristic so it is advisable to convert without the -f option and check the results, and if incorrect line breaks appear, then use the -f option and check if the conversion is better.
 
+## MTUOC-any2textGUI 
+
+This program converts a single file using the Graphical User Interface (GUI). When starting the program, the following GUI appears:
+
+![](https://github.com/aoliverg/imageswiki/blob/main/MTUOC-any2textGUI.png)
+
+Use the **Select file** button to select the file to convert, and the **Convert!** button to convert it to text. You can activate the **Fix PDF** option for PDF files that produce incorrect line breaks.
+
+## MTUOC-any2textDIR.py
+
+A program to convert all files in a directory using the terminal. You can use the -h option to get the help of the program.
+
+```
+python3 MTUOC-any2textDIR.py -h
+usage: MTUOC-any2textDIR.py [-h] -i INPUTDIR -o OUTPUTDIR [-f]
+
+MTUOC-any2textDIR: A script to convert several file formats to text using textract. It convert all
+the files in one directory and stores the converted files in another directory (if the output
+directory does not exists, it will be created). See available file formats and requirements at:
+https://textract.readthedocs.io/en/stable/
+
+optional arguments:
+  -h, --help            show this help message and exit
+  -i INPUTDIR, --input INPUTDIR
+                        The input dir containing the files to convert.
+  -o OUTPUTDIR, --output OUTPUTDIR
+                        The output dir where the converted files will be stored. If it doesn't
+                        exist, it will be created
+  -f, --fixpdf          Fix some issues in PDF conversion.
+```
+
+To convert all the files in the folder inDIR and save the converted files in the outDIR directory (if the directory doesn't exist, it will be created), do:
+
+```python3 MTUOC-any2textDIR.py -i inDIR -o outDIR```
+
+The names of the converted files will be the same of the original files adding .txt.
+
+When converting PDF files, you can use the -f option to try to fix the incorrect line breaks in the document. It uses a simple heuristic so it is advisable to convert without the -f option and check the results, and if incorrect line breaks appear, then use the -f option and check if the conversion is better.
+
+## MTUOC-any2textDIRGUI.py
+
+A program to convert all files in a directory using the Graphical User Interface (GUI). When starting the program, the following GUI appears:
+
+![](https://github.com/aoliverg/imageswiki/blob/main/MTUOC-any2textDIRGUI.png)
+
+Use the **Select input dir.** button to select the input directory containing the files to convert, the **Select output dir.** button to select the directory where the converted files will be stored, and the **Convert!** button to convert all the files to text. You can activate the **Fix PDF** option for PDF files that produce incorrect line breaks.
 
